@@ -1,0 +1,6 @@
+data/
+out/
+logs/
+paper/
+__pycache__/
+.venv/
